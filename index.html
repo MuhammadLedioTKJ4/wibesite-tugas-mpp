@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MyWallet Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  💳 MyWallet Pro
+</div>
+
+<div class="balance-card">
+  <p>Saldo Anda</p>
+  <h1>Rp <span id="saldo">0</span></h1>
+</div>
+
+<div class="card">
+  <h3>Top Up</h3>
+  <input type="number" id="topupInput" placeholder="Masukkan nominal">
+  <button onclick="topUp()">+ Top Up</button>
+</div>
+
+<div class="card">
+  <h3>Transfer</h3>
+  <input type="text" id="nama" placeholder="Nama penerima">
+  <input type="number" id="transferInput" placeholder="Nominal">
+  <button onclick="transfer()">Kirim</button>
+</div>
+
+<div class="menu">
+  <button onclick="fitur('Pulsa')">Pulsa</button>
+  <button onclick="fitur('Listrik')">Listrik</button>
+  <button onclick="fitur('QRIS')">QRIS</button>
+  <button onclick="fitur('Game')">Game</button>
+</div>
+
+<div class="card">
+  <h3>Riwayat</h3>
+  <div id="history"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
